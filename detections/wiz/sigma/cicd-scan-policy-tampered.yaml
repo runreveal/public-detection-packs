@@ -6,7 +6,7 @@ date: 2025/01/22
 references:
   - https://attack.mitre.org/techniques/T1554/
 tags:
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.t1554
   - wiz
   - application-activity
@@ -17,7 +17,7 @@ sourcetypes:
   - wiz-threats
   - wiz-issue
 mitreAttacks:
-  - TA0005
+  - TA0112
 mitreTechniques:
   - T1554
 detection:

@@ -17,7 +17,7 @@ date: 2024-01-12
 tags:
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.impact
   - attack.t1098.001
   - attack.t1484.002
@@ -46,7 +46,7 @@ risk_score: 50
 mitreAttacks:
   - TA0003
   - TA0004
-  - TA0005
+  - TA0112
   - TA0040
 mitreTechniques:
   - T1098.001

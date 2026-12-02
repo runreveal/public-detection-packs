@@ -10,7 +10,7 @@ references:
 author: RunReveal
 date: 2024-06-20
 tags:
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.t1578
   - aws
   - cloudtrail
@@ -19,7 +19,6 @@ tags:
   - signal
   - elastic-ip
   - ip-reassociation
-  - attack.defense_evasion
   - attack.persistence
 sourcetypes:
   - cloudtrail
@@ -37,6 +36,6 @@ falsepositives:
 level: low
 riskscore: 45
 mitreAttacks:
-  - TA0005
+  - TA0112
 mitreTechniques:
   - T1578

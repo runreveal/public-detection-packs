@@ -14,7 +14,7 @@ sourcetypes:
   - okta
 tags:
   - attack.persistence
-  - attack.defense-evasion
+  - attack.defense-impairment
   - okta
   - identity-access-management
   - signal
@@ -22,7 +22,7 @@ tags:
   - security-configuration
 mitreAttacks:
   - TA0003
-  - TA0005
+  - TA0112
 detection:
   selection:
     eventType|startswith: "system.idp.lifecycle."

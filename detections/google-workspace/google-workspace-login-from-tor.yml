@@ -4,7 +4,7 @@ description: A user successfully logged in to Google Workspace from the Tor netw
 file: google-workspace-login-from-tor.sql
 categories:
   - attack.initial-access
-  - attack.defense-evasion
+  - attack.stealth
   - attack.command-and-control
   - attack.t1090.003
   - google-workspace

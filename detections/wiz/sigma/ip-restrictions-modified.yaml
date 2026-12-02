@@ -4,10 +4,10 @@ description: Monitors IP allowlist/blocklist changes that could expand attack su
 author: RunReveal
 date: 2025/01/22
 references:
-  - https://attack.mitre.org/techniques/T1562/
+  - https://attack.mitre.org/techniques/T1686/001/
 tags:
-  - attack.defense-evasion
-  - attack.t1562
+  - attack.defense-impairment
+  - attack.t1686.001
   - wiz
   - network-activity
   - signal
@@ -16,9 +16,9 @@ sourcetypes:
   - wiz-threats
   - wiz-issue
 mitreAttacks:
-  - TA0005
+  - TA0112
 mitreTechniques:
-  - T1562
+  - T1686.001
 detection:
   selection:
     controlName|contains:

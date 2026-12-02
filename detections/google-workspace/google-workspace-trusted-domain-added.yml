@@ -8,7 +8,8 @@ categories:
   - attack.initial-access
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.stealth
+  - attack.defense-impairment
   - attack.t1484.002
   - attack.t1078.004
   - google-workspace
@@ -25,6 +26,7 @@ mitreAttacks:
   - TA0003
   - TA0004
   - TA0005
+  - TA0112
 mitreTechniques:
   - T1484.002
   - T1078.004

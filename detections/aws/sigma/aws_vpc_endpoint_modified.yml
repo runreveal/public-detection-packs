@@ -9,7 +9,7 @@ references:
 author: RunReveal
 date: 2024-06-20
 tags:
-  - attack.defense-evasion
+  - attack.stealth
   - attack.persistence
   - attack.command-and-control
   - attack.t1205
@@ -20,7 +20,6 @@ tags:
   - signal
   - vpc-endpoint
   - network-tampering
-  - attack.defense_evasion
 sourcetypes:
   - cloudtrail
 detection:

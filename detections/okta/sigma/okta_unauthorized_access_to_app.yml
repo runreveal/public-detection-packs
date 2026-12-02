@@ -11,7 +11,7 @@ tags:
   - attack.initial-access
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.stealth
   - attack.t1078
   - attack.t1190
   - attack.impact

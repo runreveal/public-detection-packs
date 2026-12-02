@@ -10,7 +10,7 @@ categories:
   - attack.initial-access
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.stealth
   - attack.t1078
   - tailscale
   - network

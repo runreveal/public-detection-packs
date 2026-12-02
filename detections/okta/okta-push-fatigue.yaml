@@ -8,7 +8,7 @@ description:
 file: okta-push-fatigue.sql
 categories:
   - attack.persistence
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.credential-access
   - attack.t1110
   - attack.t1556.006
@@ -23,7 +23,7 @@ notes: ""
 notificationNames: []
 mitreAttacks:
   - TA0003
-  - TA0005
+  - TA0112
   - TA0006
 mitreTechniques:
   - T1110

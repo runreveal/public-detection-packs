@@ -7,7 +7,7 @@ references:
   - https://attack.mitre.org/techniques/T1647/
 tags:
   - attack.persistence
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.t1647
   - attack.t1543
   - crowdstrike
@@ -21,7 +21,7 @@ sourcetypes:
   - crowdstrike-data
 mitreAttacks:
   - TA0003
-  - TA0005
+  - TA0112
 mitreTechniques:
   - T1647
   - T1543

@@ -15,7 +15,7 @@ sourcetypes:
 tags:
     - tier-one
     - attack.privilege-escalation
-    - attack.defense-evasion
+    - attack.defense-impairment
     - attack.persistence
     - attack.t1098
     - aws
@@ -27,7 +27,7 @@ tags:
 mitreAttacks:
     - TA0003
     - TA0004
-    - TA0005
+    - TA0112
 mitreTechniques:
     - T1098
 detection:

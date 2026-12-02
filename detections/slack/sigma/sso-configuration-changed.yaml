@@ -7,7 +7,7 @@ references:
   - https://attack.mitre.org/techniques/T1556/
 tags:
   - attack.persistence
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.t1556
   - slack
   - identity-access-management
@@ -17,7 +17,7 @@ sourcetypes:
   - slack
 mitreAttacks:
   - TA0003
-  - TA0005
+  - TA0112
 mitreTechniques:
   - T1556
 detection:

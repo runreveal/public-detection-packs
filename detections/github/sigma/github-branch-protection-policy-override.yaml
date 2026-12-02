@@ -18,11 +18,11 @@ fields:
 level: high
 riskscore: 70
 tags:
-    - attack.defense-evasion
+    - attack.defense-impairment
     - github
     - application-activity
     - signal
     - branch-protection
     - policy
 mitreAttacks:
-    - TA0005
+    - TA0112

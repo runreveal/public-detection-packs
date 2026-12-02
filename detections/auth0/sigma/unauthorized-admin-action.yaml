@@ -7,7 +7,7 @@ author: RunReveal
 date: 2025-01-27
 tags:
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.stealth
   - auth0
   - identity-access-management
   - signal

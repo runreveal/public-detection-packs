@@ -9,9 +9,9 @@ author: Austin Songer
 date: 2021-08-26
 modified: 2023-10-11
 tags:
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.impact
-  - attack.t1562.001
+  - attack.t1685
   - google-workspace
   - admin
   - identity-access-management
@@ -34,7 +34,7 @@ falsepositives:
 level: medium
 riskscore: 50
 mitreAttacks:
-  - TA0005
+  - TA0112
   - TA0040
 mitreTechniques:
-  - T1562.001
+  - T1685

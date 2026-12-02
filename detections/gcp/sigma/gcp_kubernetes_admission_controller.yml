@@ -31,7 +31,7 @@ tags:
   - attack.initial-access
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.stealth
   - attack.credential-access
   - attack.t1078.004
   - attack.t1552.007

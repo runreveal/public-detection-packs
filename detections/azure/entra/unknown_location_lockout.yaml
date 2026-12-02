@@ -10,7 +10,7 @@ categories:
   - attack.initial-access
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.stealth
   - attack.credential-access
   - attack.impact
   - attack.t1110

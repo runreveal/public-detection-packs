@@ -11,7 +11,8 @@ tags:
   - attack.initial-access
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.stealth
+  - attack.defense-impairment
   - attack.credential-access
   - aws
   - guardduty
@@ -25,11 +26,12 @@ mitreAttacks:
   - TA0003
   - TA0004
   - TA0005
+  - TA0112
   - TA0006
 mitreTechniques:
   - T1078
   - T1110
-  - T1562
+  - T1685
 sourcetypes:
   - guardduty
 detection:

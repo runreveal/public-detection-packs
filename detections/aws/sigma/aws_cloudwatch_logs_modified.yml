@@ -9,7 +9,7 @@ references:
 author: RunReveal
 date: 2024-06-20
 tags:
-  - attack.defense-evasion
+  - attack.stealth
   - attack.t1070
   - aws
   - cloudtrail
@@ -18,7 +18,6 @@ tags:
   - signal
   - cloudwatch
   - log-tampering
-  - attack.defense_evasion
 sourcetypes:
   - cloudtrail
 detection:

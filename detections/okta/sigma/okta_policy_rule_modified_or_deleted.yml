@@ -9,7 +9,7 @@ date: 2021-09-12
 modified: 2022-10-09
 tags:
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.impact
   - attack.t1484.002
   - okta
@@ -35,5 +35,5 @@ mitreTechniques:
   - T1484.002
 mitreAttacks:
   - TA0004
-  - TA0005
+  - TA0112
   - TA0040

@@ -11,7 +11,7 @@ sourcetypes:
     - gsuite
 tags:
     - tier-one
-    - attack.defense-evasion
+    - attack.defense-impairment
     - attack.credential-access
     - google-workspace
     - gsuite
@@ -20,7 +20,7 @@ tags:
     - security-configuration
     - mfa
 mitreAttacks:
-    - TA0005
+    - TA0112
     - TA0006
 detection:
     selection:

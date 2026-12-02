@@ -17,7 +17,7 @@ fields:
 level: high
 riskscore: 70
 tags:
-    - attack.defense-evasion
+    - attack.stealth
     - attack.collection
     - notion
     - audit-activity

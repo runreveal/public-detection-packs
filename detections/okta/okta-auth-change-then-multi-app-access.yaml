@@ -10,7 +10,8 @@ categories:
   - attack.initial-access
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.stealth
+  - attack.defense-impairment
   - attack.credential-access
   - attack.lateral-movement
   - attack.t1078
@@ -31,6 +32,7 @@ mitreAttacks:
   - TA0003
   - TA0004
   - TA0005
+  - TA0112
   - TA0006
   - TA0008
 mitreTechniques:

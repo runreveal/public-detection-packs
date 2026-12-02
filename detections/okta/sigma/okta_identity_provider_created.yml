@@ -9,7 +9,7 @@ date: 2023-09-07
 tags:
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.t1098.001
   - attack.t1484.002
   - okta
@@ -24,7 +24,7 @@ sourcetypes:
 mitreAttacks:
   - TA0003
   - TA0004
-  - TA0005
+  - TA0112
 mitreTechniques:
   - T1098.001
   - T1484.002
