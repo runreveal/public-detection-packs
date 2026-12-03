@@ -1,0 +1,32 @@
+name: aws-iam-user-created-with-console-access
+displayName: AWS IAM User Created with Console Access
+description: >
+  Detects a new IAM user being given AWS Management Console access: a
+  successful CreateUser followed by a successful CreateLoginProfile for the
+  same user in the same account within {window} minutes. CloudTrail records
+  the two API calls as separate events, so this correlates them. A new user
+  with a console password could indicate persistence or backdoor creation.
+  Legitimate onboarding and automation also create users this way.
+file: aws_iam_user_created_with_console_access.sql
+categories:
+  - attack.persistence
+  - attack.t1136.003
+  - aws
+  - cloudtrail
+  - identity-access-management
+  - entity-management
+  - signal
+  - iam
+  - user-creation
+  - console-access
+mitreAttacks:
+  - TA0003
+mitreTechniques:
+  - T1136.003
+severity: Medium
+riskScore: 60
+schedule: "*/15 * * * *"
+parameters:
+  window: "60"
+sourceTypes:
+  - cloudtrail
