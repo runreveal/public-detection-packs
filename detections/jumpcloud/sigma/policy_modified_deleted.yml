@@ -9,7 +9,7 @@ references:
 tags:
   - tier-one
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.impact
   - attack.t1484.002
   - attack.persistence
@@ -23,7 +23,7 @@ sourcetypes:
   - jumpcloud
 mitreAttacks:
   - TA0004
-  - TA0005
+  - TA0112
   - TA0040
 mitreTechniques:
   - T1484.002

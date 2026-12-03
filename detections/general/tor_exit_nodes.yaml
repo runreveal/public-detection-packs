@@ -6,9 +6,8 @@ description:
   with a known TOR exit node.
 categories:
   - attack.command-and-control
-  - attack.defense-evasion
+  - attack.stealth
   - attack.t1090.003
-  - attack.t1562.006
   - general
   - network-activity
   - signal
@@ -21,4 +20,3 @@ mitreAttacks:
   - TA0005
 mitreTechniques:
   - T1090.003
-  - T1562.006

@@ -6,9 +6,9 @@ date: 2025-05-26
 references:
   - https://docs.jumpcloud.com/api/insights/directory/1.0/index.html
 tags:
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.impact
-  - attack.t1562.001
+  - attack.t1686.001
   - attack.persistence
   - jumpcloud
   - system-activity
@@ -18,10 +18,10 @@ tags:
 sourcetypes:
   - jumpcloud
 mitreAttacks:
-  - TA0005
+  - TA0112
   - TA0040
 mitreTechniques:
-  - T1562.001
+  - T1686.001
 detection:
   selection:
     normalized.eventName:

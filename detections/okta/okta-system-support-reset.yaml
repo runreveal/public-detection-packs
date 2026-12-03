@@ -11,7 +11,7 @@ file: okta-system-support-reset.sql
 categories:
   - attack.persistence
   - attack.credential-access
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.privilege-escalation
   - attack.t1098
   - attack.t1556.006
@@ -28,7 +28,7 @@ categories:
 mitreAttacks:
   - TA0003
   - TA0006
-  - TA0005
+  - TA0112
   - TA0004
 mitreTechniques:
   - T1098

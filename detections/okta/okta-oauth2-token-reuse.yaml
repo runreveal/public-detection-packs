@@ -9,7 +9,6 @@ description:
   tokens.
 file: okta-oauth2-token-reuse.sql
 categories:
-  - attack.defense-evasion
   - attack.credential-access
   - attack.lateral-movement
   - attack.t1528
@@ -25,7 +24,6 @@ categories:
   - replay-attack
   - token-compromise
 mitreAttacks:
-  - TA0005
   - TA0006
   - TA0008
 mitreTechniques:

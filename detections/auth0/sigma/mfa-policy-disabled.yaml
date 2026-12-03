@@ -6,7 +6,7 @@ references:
 author: RunReveal
 date: 2025-01-27
 tags:
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.persistence
   - auth0
   - identity-access-management
@@ -36,8 +36,8 @@ falsepositives:
 level: high
 riskscore: 85
 mitreAttacks:
-  - TA0005
+  - TA0112
   - TA0003
 mitreTechniques:
-  - T1562
+  - T1685
   - T1556

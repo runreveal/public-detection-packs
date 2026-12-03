@@ -30,6 +30,6 @@ falsepositives:
 level: critical
 riskscore: 90
 mitreAttacks:
-  - TA0005
+  - TA0112
 mitreTechniques:
-  - T1562.001
+  - T1685

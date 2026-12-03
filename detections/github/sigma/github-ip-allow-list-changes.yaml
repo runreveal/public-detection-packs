@@ -26,7 +26,7 @@ fields:
 level: high
 riskscore: 70
 tags:
-    - attack.defense-evasion
+    - attack.defense-impairment
     - attack.persistence
     - github
     - network-activity
@@ -34,5 +34,5 @@ tags:
     - network-security
     - access-control
 mitreAttacks:
-    - TA0005
+    - TA0112
     - TA0003

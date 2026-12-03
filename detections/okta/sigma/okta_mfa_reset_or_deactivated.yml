@@ -9,7 +9,7 @@ date: 2021-09-21
 modified: 2022-10-09
 tags:
   - attack.persistence
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.credential-access
   - attack.t1556.006
   - okta
@@ -23,7 +23,7 @@ sourcetypes:
   - okta
 mitreAttacks:
   - TA0003
-  - TA0005
+  - TA0112
   - TA0006
 mitreTechniques:
   - T1556.006

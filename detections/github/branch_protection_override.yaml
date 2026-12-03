@@ -19,7 +19,7 @@ schedule: "*/15 * * * *"
 sourceTypes:
   - github-webhook
 mitreAttacks:
-  - TA0005
+  - TA0112
   - TA0011
 mitreTechniques:
-  - T1562.001
+  - T1685

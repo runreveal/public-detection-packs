@@ -17,7 +17,7 @@ fields:
 level: high
 riskscore: 80
 tags:
-    - attack.defense-evasion
+    - attack.defense-impairment
     - attack.persistence
     - notion
     - identity-access-management
@@ -25,5 +25,5 @@ tags:
     - authentication
     - security-configuration
 mitreAttacks:
-    - TA0005
+    - TA0112
     - TA0003

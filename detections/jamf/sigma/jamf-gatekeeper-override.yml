@@ -25,6 +25,6 @@ falsepositives:
 level: high
 riskscore: 70
 mitreAttacks:
-  - TA0005
+  - TA0112
 mitreTechniques:
   - T1553.001

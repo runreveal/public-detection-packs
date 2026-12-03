@@ -10,8 +10,8 @@ description:
 file: okta-network-zone-policy-changes.sql
 categories:
   - attack.privilege-escalation
-  - attack.defense-evasion
-  - attack.t1562.007
+  - attack.defense-impairment
+  - attack.t1686.001
   - attack.t1484.002
   - okta
   - admin
@@ -25,9 +25,9 @@ categories:
   - ip-restriction
 mitreAttacks:
   - TA0004
-  - TA0005
+  - TA0112
 mitreTechniques:
-  - T1562.007
+  - T1686.001
   - T1484.002
 severity: High
 riskScore: 80

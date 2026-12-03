@@ -7,8 +7,8 @@ description:
 file: google-workspace-add-mobile-app-whitelist.sql
 categories:
   - attack.privilege-escalation
-  - attack.defense-evasion
-  - attack.t1562.001
+  - attack.defense-impairment
+  - attack.t1685
   - attack.t1484.002
   - google-workspace
   - admin
@@ -19,9 +19,9 @@ categories:
   - gsuite
 mitreAttacks:
   - TA0004
-  - TA0005
+  - TA0112
 mitreTechniques:
-  - T1562.001
+  - T1685
   - T1484.002
 severity: Medium
 riskScore: 60

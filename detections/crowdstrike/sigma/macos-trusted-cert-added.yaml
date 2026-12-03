@@ -6,7 +6,7 @@ date: 2025/01/22
 references:
   - https://attack.mitre.org/techniques/T1553/
 tags:
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.persistence
   - attack.t1553
   - attack.t1553.004
@@ -20,7 +20,7 @@ sourcetypes:
   - crowdstrike-fdr
   - crowdstrike-data
 mitreAttacks:
-  - TA0005
+  - TA0112
   - TA0003
 mitreTechniques:
   - T1553

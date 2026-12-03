@@ -4,10 +4,10 @@ description: Detects data loss prevention policy tampering that could enable dat
 author: RunReveal
 date: 2025/01/22
 references:
-  - https://attack.mitre.org/techniques/T1562/
+  - https://attack.mitre.org/techniques/T1685/
 tags:
-  - attack.defense-evasion
-  - attack.t1562
+  - attack.defense-impairment
+  - attack.t1685
   - slack
   - application-activity
   - signal
@@ -15,9 +15,9 @@ tags:
 sourcetypes:
   - slack
 mitreAttacks:
-  - TA0005
+  - TA0112
 mitreTechniques:
-  - T1562
+  - T1685
 detection:
   selection:
     action|contains:

@@ -8,9 +8,9 @@ author: Austin Songer @austinsonger
 date: 2021-09-12
 modified: 2022-10-09
 tags:
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.impact
-  - attack.t1562.001
+  - attack.t1686.001
   - okta
   - admin
   - identity-access-management
@@ -21,10 +21,10 @@ tags:
 sourcetypes:
   - okta
 mitreAttacks:
-  - TA0005
+  - TA0112
   - TA0040
 mitreTechniques:
-  - T1562.001
+  - T1686.001
 detection:
   selection:
     eventtype:

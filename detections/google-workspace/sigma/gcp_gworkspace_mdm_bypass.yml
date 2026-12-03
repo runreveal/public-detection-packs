@@ -9,7 +9,7 @@ description:
 references:
   - https://cloud.google.com/logging/docs/audit/gsuite-audit-logging
   - https://developers.google.com/admin-sdk/reports/v1/appendix/activity/mobile
-  - https://attack.mitre.org/techniques/T1562/001/
+  - https://attack.mitre.org/techniques/T1685/
 author: RunReveal
 date: 2025-10-21
 tags:
@@ -42,6 +42,6 @@ falsepositives:
 level: high
 riskscore: 75
 mitreAttacks:
-  - TA0005
+  - TA0112
 mitreTechniques:
-  - T1562.001
+  - T1685

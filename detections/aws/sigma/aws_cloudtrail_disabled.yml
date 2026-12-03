@@ -8,7 +8,7 @@ description:
 references:
   - https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_StopLogging.html
   - https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_DeleteTrail.html
-  - https://attack.mitre.org/techniques/T1562/008/
+  - https://attack.mitre.org/techniques/T1685/002/
 author: RunReveal
 date: 2025-10-21
 tags:
@@ -19,7 +19,7 @@ tags:
   - audit-activity
   - signal
   - log-tampering
-  - defense-evasion
+  - defense-impairment
 sourcetypes:
   - cloudtrail
 detection:
@@ -37,6 +37,6 @@ falsepositives:
 level: critical
 riskscore: 95
 mitreAttacks:
-  - TA0005
+  - TA0112
 mitreTechniques:
-  - T1562.008
+  - T1685.002

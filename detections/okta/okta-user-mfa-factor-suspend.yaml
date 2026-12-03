@@ -9,7 +9,7 @@ description:
   requirements.
 file: okta-user-mfa-factor-suspend.sql
 categories:
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.persistence
   - attack.credential-access
   - attack.privilege-escalation
@@ -25,7 +25,7 @@ categories:
   - administrative-action
   - authentication-weakening
 mitreAttacks:
-  - TA0005
+  - TA0112
   - TA0003
   - TA0006
   - TA0004

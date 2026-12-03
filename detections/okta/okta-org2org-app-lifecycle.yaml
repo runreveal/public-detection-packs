@@ -10,7 +10,7 @@ file: okta-org2org-app-lifecycle.sql
 categories:
   - attack.persistence
   - attack.privilege-escalation
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.t1484.002
   - attack.t1098.003
   - okta
@@ -26,7 +26,7 @@ categories:
 mitreAttacks:
   - TA0003
   - TA0004
-  - TA0005
+  - TA0112
 mitreTechniques:
   - T1484.002
   - T1098.003

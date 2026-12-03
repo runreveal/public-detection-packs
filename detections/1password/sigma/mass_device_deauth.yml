@@ -8,8 +8,8 @@ date: 2025-01-06
 references:
   - https://developer.1password.com/docs/events-api/audit-events/
 tags:
-  - attack.defense-evasion
-  - attack.t1562
+  - attack.defense-impairment
+  - attack.t1685
   - 1password
   - identity-access-management
   - authentication
@@ -18,9 +18,9 @@ tags:
 sourcetypes:
   - 1password
 mitreAttacks:
-  - TA0005
+  - TA0112
 mitreTechniques:
-  - T1562
+  - T1685
 detection:
   selection:
     normalized.eventName:

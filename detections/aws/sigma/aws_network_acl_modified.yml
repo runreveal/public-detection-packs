@@ -9,17 +9,16 @@ references:
 author: RunReveal
 date: 2024-06-20
 tags:
-  - attack.defense-evasion
+  - attack.defense-impairment
   - attack.command-and-control
-  - attack.t1562.007
+  - attack.t1686.001
   - aws
   - cloudtrail
   - network-activity
   - network-configuration
   - signal
   - network-acl
-  - defense-evasion
-  - attack.defense_evasion
+  - defense-impairment
 sourcetypes:
   - cloudtrail
 detection:
@@ -40,7 +39,7 @@ falsepositives:
 level: medium
 riskscore: 55
 mitreAttacks:
-  - TA0005
+  - TA0112
   - TA0011
 mitreTechniques:
-  - T1562.007
+  - T1686.001
