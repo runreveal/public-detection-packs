@@ -1,25 +1,44 @@
 title: GitHub Personal Access Token Created
 status: test
 description: |
-  Detects creation of personal access tokens and OAuth access/authorization
-  tokens in GitHub.
+  Detects fine-grained personal access tokens that request or are granted
+  access to organization resources. In the audit log these are
+  personal_access_token.request_created, recorded when the organization
+  requires approval, and personal_access_token.access_granted. Over webhooks
+  they are the personal_access_token_request event with the created or
+  approved action. Creation of classic personal access tokens and OAuth
+  tokens is only recorded in the user's security log, which organization
+  audit logs and webhooks do not include.
+references:
+    - https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/audit-log-events-for-your-organization#personal_access_token
+    - https://docs.github.com/en/webhooks/webhook-events-and-payloads#personal_access_token_request
+    - https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/security-log-events#personal_access_token
 author: RunReveal
 logsource:
     product: github
 sourcetypes:
     - github-webhook
 detection:
-    selection:
+    selection_audit_log:
         action:
-            - 'personal_access_token.create'
-            - 'oauth_access.create'
-            - 'oauth_authorization.create'
-            - 'personal_access_token.access'
-    condition: selection
+            - 'personal_access_token.request_created'
+            - 'personal_access_token.access_granted'
+    selection_webhook:
+        eventName: 'personal_access_token_request'
+        action:
+            - 'created'
+            - 'approved'
+    condition: selection_audit_log or selection_webhook
 fields:
     - action
-    - actor.email
     - actor.username
+    - srcIP
+    - user
+    - user_programmatic_access_name
+    - repository_selection
+    - personal_access_token_request.owner.login
+    - personal_access_token_request.token_name
+    - personal_access_token_request.repository_selection
 level: medium
 riskscore: 60
 tags:
