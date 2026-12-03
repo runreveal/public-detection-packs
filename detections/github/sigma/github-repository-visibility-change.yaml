@@ -1,27 +1,37 @@
 title: GitHub Repository Visibility Change
 status: test
 description: |
-  Detects changes to GitHub repository visibility, excluding repositories
-  that are already public.
+  Detects when the visibility of a GitHub repository changes. In the audit
+  log this is repo.access, which covers every change between public, private
+  and internal. Over webhooks it is the repository event with the publicized
+  or privatized action. GitHub sends no webhook for changes to or from
+  internal.
+references:
+    - https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/audit-log-events-for-your-organization#repo
+    - https://docs.github.com/en/webhooks/webhook-events-and-payloads#repository
 author: RunReveal
 logsource:
     product: github
 sourcetypes:
     - github-webhook
 detection:
-    selection:
+    selection_audit_log:
         action: 'repo.access'
-    filter_public:
-        visibility: 'public'
-    filter_private:
-        public_repo: 'false'
-    condition: selection and not filter_public and not filter_private
+    selection_webhook:
+        eventName: 'repository'
+        action:
+            - 'publicized'
+            - 'privatized'
+    condition: selection_audit_log or selection_webhook
 fields:
     - action
-    - actor.email
     - actor.username
+    - srcIP
+    - repo
+    - previous_visibility
     - visibility
-    - public_repo
+    - repository.full_name
+    - repository.visibility
 level: high
 riskscore: 80
 tags:
