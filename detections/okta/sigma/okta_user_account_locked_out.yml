@@ -8,6 +8,7 @@ author: Austin Songer @austinsonger
 date: 2021-09-12
 modified: 2022-10-09
 tags:
+  - tier-one
   - attack.credential-access
   - attack.impact
   - attack.t1531
@@ -29,9 +30,11 @@ mitreTechniques:
   - T1110
 detection:
   selection:
-    displaymessage: Max sign in attempts exceeded
+    eventName:
+    - user.account.lock
+    - user.account.lock.limit
   condition: selection
 falsepositives:
-  - Unknown
+  - User accidentally locked himself out.
 level: high
 riskscore: 80
