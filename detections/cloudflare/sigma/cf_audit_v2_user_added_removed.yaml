@@ -1,0 +1,59 @@
+title: Cloudflare Audit v2 User Added or Removed
+status: stable
+description: |
+  A member was added to or removed from your Cloudflare account. Uses Cloudflare Audit
+  Logs v2, matching the members product with a create or delete action. ActionType is the
+  Logpush field and action.type the API field.
+references:
+  - https://developers.cloudflare.com/fundamentals/setup/manage-members/
+  - https://developers.cloudflare.com/fundamentals/account/account-security/audit-logs/
+author: RunReveal
+date: 2026-12-07
+modified: 2026-12-07
+tags:
+  - cloudflare
+  - cf-audit-v2
+  - identity-access-management
+  - signal
+  - audit
+  - entity-management
+  - user-management
+  - attack.persistence
+  - attack.privilege-escalation
+  - attack.t1098
+sourcetypes:
+  - cf-audit-v2
+riskscore: 50
+mitreAttacks:
+  - TA0003
+  - TA0004
+mitreTechniques:
+  - T1098
+detection:
+  selection_product:
+    serviceName: members
+  selection_logpush:
+    ActionType:
+      - create
+      - delete
+  selection_api:
+    action.type:
+      - create
+      - delete
+  condition: selection_product and (selection_logpush or selection_api)
+falsepositives:
+  - Legitimate user onboarding and offboarding
+  - Administrative user management activities
+  - Automated provisioning systems
+level: medium
+fields:
+  - eventName
+  - actor.email
+  - actor.id
+  - srcIP
+  - serviceName
+  - ActionType
+  - ActorType
+  - ActorContext
+  - ResourceID
+  - AccountName
