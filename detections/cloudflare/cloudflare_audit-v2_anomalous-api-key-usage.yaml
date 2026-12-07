@@ -1,0 +1,40 @@
+name: cf-audit-v2-anomalous-api-key-usage
+displayName: Cloudflare Audit v2 Anomalous API Key Usage
+description: |
+  A Cloudflare API key or token was used by an actor for the first time, or from an
+  AS organization not seen for that actor in the previous month. Uses Cloudflare Audit
+  Logs v2, where ActorContext identifies API, API key and API token access.
+file: cloudflare_audit-v2_anomalous-api-key-usage.sql
+categories:
+  - cloudflare
+  - cf-audit-v2
+  - identity-access-management
+  - signal
+  - audit
+  - authentication
+  - api-key
+  - anomaly-detection
+  - attack.initial-access
+  - attack.persistence
+  - attack.privilege-escalation
+  - attack.stealth
+  - attack.credential-access
+  - attack.t1078
+  - attack.t1535
+riskScore: 85
+severity: High
+schedule: "*/25 * * * *"
+sourceTypes:
+  - cf-audit-v2
+mitreAttacks:
+  - TA0001
+  - TA0003
+  - TA0004
+  - TA0005
+  - TA0006
+mitreTechniques:
+  - T1078
+  - T1535
+falsepositives:
+  - New automation or CI systems using an API token
+  - Administrators working from a new network or cloud provider
